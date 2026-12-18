@@ -850,11 +850,11 @@
     },
     {
       "catena": "Eurospin",
-      "validoDal": "2026-12-21",
-      "validoAl": "2027-01-03",
-      "fonte": "https://digitalflyer.eurospin.it/files/6ddd4911-377d-43a1-81d4-f8886c49a4f7/RIAP_Benevento_Valfortore_21Dic_03Gen.pdf",
+      "validoDal": "2026-12-10",
+      "validoAl": "2026-12-24",
+      "fonte": "https://digitalflyer.eurospin.it/files/fb2bfa45-0cc3-47e3-8cea-22465dcc25f2/EIT-SPESA.pdf",
       "pagine": [
-        "https://digitalflyer.eurospin.it/files/6ddd4911-377d-43a1-81d4-f8886c49a4f7/RIAP_Benevento_Valfortore_21Dic_03Gen.pdf"
+        "https://digitalflyer.eurospin.it/files/fb2bfa45-0cc3-47e3-8cea-22465dcc25f2/EIT-SPESA.pdf"
       ],
       "zona": {
         "nome": "Benevento — Via Valfortore n.12",
@@ -865,11 +865,11 @@
     },
     {
       "catena": "Eurospin",
-      "validoDal": "2026-12-10",
-      "validoAl": "2026-12-24",
-      "fonte": "https://digitalflyer.eurospin.it/files/fb2bfa45-0cc3-47e3-8cea-22465dcc25f2/EIT-SPESA.pdf",
+      "validoDal": "2026-12-21",
+      "validoAl": "2027-01-03",
+      "fonte": "https://digitalflyer.eurospin.it/files/6ddd4911-377d-43a1-81d4-f8886c49a4f7/RIAP_Benevento_Valfortore_21Dic_03Gen.pdf",
       "pagine": [
-        "https://digitalflyer.eurospin.it/files/fb2bfa45-0cc3-47e3-8cea-22465dcc25f2/EIT-SPESA.pdf"
+        "https://digitalflyer.eurospin.it/files/6ddd4911-377d-43a1-81d4-f8886c49a4f7/RIAP_Benevento_Valfortore_21Dic_03Gen.pdf"
       ],
       "zona": {
         "nome": "Benevento — Via Valfortore n.12",
