@@ -1,5 +1,5 @@
 {
-  "generatoIl": "2026-12-22",
+  "generatoIl": "2026-12-23",
   "catene": [
     {
       "catena": "Decò",
@@ -730,11 +730,26 @@
     },
     {
       "catena": "Etè",
-      "validoDal": "2026-12-15",
-      "validoAl": "2026-12-26",
+      "validoDal": "2026-12-27",
+      "validoAl": "2027-01-06",
       "fonte": "https://etesupermercati.it/volantino_digitale_14.pdf",
       "pagine": [
         "https://etesupermercati.it/volantino_digitale_14.pdf"
+      ],
+      "zona": {
+        "nome": "Campania",
+        "lat": 40.85,
+        "lon": 14.27,
+        "raggioKm": 90
+      }
+    },
+    {
+      "catena": "Etè",
+      "validoDal": "2026-12-27",
+      "validoAl": "2027-01-06",
+      "fonte": "https://etesupermercati.it/volantino_digitale_16.pdf",
+      "pagine": [
+        "https://etesupermercati.it/volantino_digitale_16.pdf"
       ],
       "zona": {
         "nome": "Campania",
