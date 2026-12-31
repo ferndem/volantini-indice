@@ -1,5 +1,5 @@
 {
-  "generatoIl": "2026-12-30",
+  "generatoIl": "2026-12-31",
   "catene": [
     {
       "catena": "Decò",
@@ -1623,19 +1623,6 @@
         "https://resources.volantinopiu.it/flyer/3/0/3/3/2/pagine/17.jpg",
         "https://resources.volantinopiu.it/flyer/3/0/3/3/2/pagine/18.jpg",
         "https://resources.volantinopiu.it/flyer/3/0/3/3/2/pagine/19.jpg"
-      ],
-      "formato": "Supermercati"
-    },
-    {
-      "catena": "Pro7",
-      "validoDal": "2026-12-30",
-      "validoAl": "2027-01-31",
-      "fonte": "https://pro7.volantinopiu.com/volantino3048300.html",
-      "pagine": [
-        "https://resources.volantinopiu.it/flyer/3/0/4/8/3/pagine/1.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/4/8/3/pagine/2.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/4/8/3/pagine/3.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/4/8/3/pagine/4.jpg"
       ],
       "formato": "Supermercati"
     },
