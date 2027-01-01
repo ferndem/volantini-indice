@@ -1,5 +1,5 @@
 {
-  "generatoIl": "2026-12-31",
+  "generatoIl": "2027-01-01",
   "catene": [
     {
       "catena": "Decò",
@@ -545,6 +545,21 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Beinasco — Strada Orbassano",
+        "lat": 45.018,
+        "lon": 7.574,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/76b8b430-7a79-4384-af77-2133bbd811af/EIT-DAMP.pdf",
@@ -575,6 +590,21 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Benevento — S.S. Appia Km 257,700 - Contrada Pontecorvo",
+        "lat": 41.112,
+        "lon": 14.75,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/76b8b430-7a79-4384-af77-2133bbd811af/EIT-DAMP.pdf",
@@ -595,6 +625,21 @@
       "fonte": "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf",
       "pagine": [
         "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Benevento — Via Valfortore n.12",
+        "lat": 41.141,
+        "lon": 14.779,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
       ],
       "zona": {
         "nome": "Benevento — Via Valfortore n.12",
@@ -650,6 +695,21 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Benevento — Via Napoli, 17/19/21",
+        "lat": 41.127,
+        "lon": 14.776,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/76b8b430-7a79-4384-af77-2133bbd811af/EIT-DAMP.pdf",
@@ -680,6 +740,21 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Borgaro Torinese — Via Lanzo ang. Stati Uniti",
+        "lat": 45.145,
+        "lon": 7.656,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/76b8b430-7a79-4384-af77-2133bbd811af/EIT-DAMP.pdf",
@@ -710,6 +785,21 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Chivasso — Corso G. Ferraris",
+        "lat": 45.191,
+        "lon": 7.896,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/76b8b430-7a79-4384-af77-2133bbd811af/EIT-DAMP.pdf",
@@ -740,6 +830,21 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Collegno — C.so F.lli Cervi",
+        "lat": 45.079,
+        "lon": 7.588,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/76b8b430-7a79-4384-af77-2133bbd811af/EIT-DAMP.pdf",
@@ -760,6 +865,21 @@
       "fonte": "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf",
       "pagine": [
         "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Cuorgnè — Via Torino, 16",
+        "lat": 45.39,
+        "lon": 7.653,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
       ],
       "zona": {
         "nome": "Cuorgnè — Via Torino, 16",
@@ -800,11 +920,41 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Moncalieri — Strada Genova, 210",
+        "lat": 44.99,
+        "lon": 7.721,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf",
       "pagine": [
         "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Montalto Dora — Via Aosta 77",
+        "lat": 45.498,
+        "lon": 7.859,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
       ],
       "zona": {
         "nome": "Montalto Dora — Via Aosta 77",
@@ -845,6 +995,21 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Nichelino — Via Giusti, 67",
+        "lat": 44.994,
+        "lon": 7.653,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/76b8b430-7a79-4384-af77-2133bbd811af/EIT-DAMP.pdf",
@@ -865,6 +1030,21 @@
       "fonte": "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf",
       "pagine": [
         "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Orbassano — Strada per Piossasco",
+        "lat": 45.001,
+        "lon": 7.52,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
       ],
       "zona": {
         "nome": "Orbassano — Strada per Piossasco",
@@ -905,11 +1085,41 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Osasco — Via Pinerolo",
+        "lat": 44.836,
+        "lon": 7.293,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf",
       "pagine": [
         "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Paolisi — SS 7 Via Appia, Km 238,000",
+        "lat": 41.047,
+        "lon": 14.588,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
       ],
       "zona": {
         "nome": "Paolisi — SS 7 Via Appia, Km 238,000",
@@ -950,11 +1160,41 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Pinerolo — Vialle 17 Febbraio 1848, 5",
+        "lat": 44.885,
+        "lon": 7.319,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf",
       "pagine": [
         "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Piossasco — Via Susa",
+        "lat": 45,
+        "lon": 7.467,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
       ],
       "zona": {
         "nome": "Piossasco — Via Susa",
@@ -985,6 +1225,21 @@
       "fonte": "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf",
       "pagine": [
         "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Rivarolo Canavese — Corso Re Arduino",
+        "lat": 45.321,
+        "lon": 7.728,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
       ],
       "zona": {
         "nome": "Rivarolo Canavese — Corso Re Arduino",
@@ -1025,11 +1280,41 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Rivoli — Corso Susa 240",
+        "lat": 45.082,
+        "lon": 7.501,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf",
       "pagine": [
         "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Rivoli — C.so Luigi Einaudi, 80/A",
+        "lat": 45.068,
+        "lon": 7.534,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
       ],
       "zona": {
         "nome": "Rivoli — C.so Luigi Einaudi, 80/A",
@@ -1070,11 +1355,41 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "S. Antonino di Susa — C.so Moncenisio 27",
+        "lat": 45.108,
+        "lon": 7.264,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf",
       "pagine": [
         "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "S.Salvatore Telesino — Via Bagni Vecchi,35",
+        "lat": 41.223,
+        "lon": 14.522,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
       ],
       "zona": {
         "nome": "S.Salvatore Telesino — Via Bagni Vecchi,35",
@@ -1115,6 +1430,21 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "San Maurizio Canavese — Via Torino",
+        "lat": 45.213,
+        "lon": 7.614,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/76b8b430-7a79-4384-af77-2133bbd811af/EIT-DAMP.pdf",
@@ -1135,6 +1465,21 @@
       "fonte": "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf",
       "pagine": [
         "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Sant'Agata de' Goti — S.P. 121 Contrada Capellino, snc",
+        "lat": 41.095,
+        "lon": 14.492,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
       ],
       "zona": {
         "nome": "Sant'Agata de' Goti — S.P. 121 Contrada Capellino, snc",
@@ -1175,11 +1520,41 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Sant'Ambrogio — Corso Moncenisio 125",
+        "lat": 45.1,
+        "lon": 7.397,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf",
       "pagine": [
         "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Settimo Torinese — Via Torino 72",
+        "lat": 45.133,
+        "lon": 7.759,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
       ],
       "zona": {
         "nome": "Settimo Torinese — Via Torino 72",
@@ -1220,6 +1595,21 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Susa — Corso Stati Uniti 41",
+        "lat": 45.137,
+        "lon": 7.059,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/76b8b430-7a79-4384-af77-2133bbd811af/EIT-DAMP.pdf",
@@ -1250,6 +1640,21 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Torino — Corso Vercelli",
+        "lat": 45.108,
+        "lon": 7.694,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/76b8b430-7a79-4384-af77-2133bbd811af/EIT-DAMP.pdf",
@@ -1280,6 +1685,21 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Torino — Via Cigna, 115",
+        "lat": 45.092,
+        "lon": 7.685,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/76b8b430-7a79-4384-af77-2133bbd811af/EIT-DAMP.pdf",
@@ -1310,6 +1730,21 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Torino — Via Pirano, 32 A/1",
+        "lat": 45.103,
+        "lon": 7.644,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/76b8b430-7a79-4384-af77-2133bbd811af/EIT-DAMP.pdf",
@@ -1340,6 +1775,21 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Torino — Via Lanzo  132",
+        "lat": 45.113,
+        "lon": 7.66,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/76b8b430-7a79-4384-af77-2133bbd811af/EIT-DAMP.pdf",
@@ -1370,6 +1820,21 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Torino — Via Rio De Janeiro, 25",
+        "lat": 45.058,
+        "lon": 7.65,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/76b8b430-7a79-4384-af77-2133bbd811af/EIT-DAMP.pdf",
@@ -1400,6 +1865,21 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Torino — Corso Orbassano, 470/6",
+        "lat": 45.032,
+        "lon": 7.614,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/76b8b430-7a79-4384-af77-2133bbd811af/EIT-DAMP.pdf",
@@ -1420,6 +1900,21 @@
       "fonte": "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf",
       "pagine": [
         "https://digitalflyer.eurospin.it/files/5c90b234-e7f4-4669-bc35-e1ec83ffca55/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Torino — Via F.lli Garrone",
+        "lat": 45.011,
+        "lon": 7.653,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
       ],
       "zona": {
         "nome": "Torino — Via F.lli Garrone",
@@ -1460,6 +1955,36 @@
     },
     {
       "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Torino — Via Fornaca, 30/a",
+        "lat": 45.066,
+        "lon": 7.623,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
+      "validoDal": "2027-01-04",
+      "validoAl": "2027-01-10",
+      "fonte": "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf",
+      "pagine": [
+        "https://digitalflyer.eurospin.it/files/73467aff-08c9-4812-b02d-382585ab60e0/EIT-SPESA.pdf"
+      ],
+      "zona": {
+        "nome": "Torino — C.so Grosseto",
+        "lat": 45.104,
+        "lon": 7.686,
+        "raggioKm": 15
+      }
+    },
+    {
+      "catena": "Eurospin",
       "validoDal": "2026-12-28",
       "validoAl": "2027-01-03",
       "fonte": "https://digitalflyer.eurospin.it/files/76b8b430-7a79-4384-af77-2133bbd811af/EIT-DAMP.pdf",
@@ -1472,59 +1997,6 @@
         "lon": 7.686,
         "raggioKm": 15
       }
-    },
-    {
-      "catena": "Pro7",
-      "validoDal": "2026-10-15",
-      "validoAl": "2026-12-31",
-      "fonte": "https://pro7.volantinopiu.com/volantino2916700.html",
-      "pagine": [
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/1.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/2.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/3.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/4.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/5.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/6.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/7.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/8.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/9.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/10.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/11.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/12.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/13.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/14.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/15.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/16.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/17.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/18.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/19.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/20.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/21.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/22.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/23.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/24.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/25.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/26.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/1/6/7/pagine/27.jpg"
-      ],
-      "formato": "Supermercati"
-    },
-    {
-      "catena": "Pro7",
-      "validoDal": "2026-10-29",
-      "validoAl": "2026-12-31",
-      "fonte": "https://pro7.volantinopiu.com/volantino2934700.html",
-      "pagine": [
-        "https://resources.volantinopiu.it/flyer/2/9/3/4/7/pagine/1.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/3/4/7/pagine/2.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/3/4/7/pagine/3.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/3/4/7/pagine/4.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/3/4/7/pagine/5.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/3/4/7/pagine/6.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/3/4/7/pagine/7.jpg",
-        "https://resources.volantinopiu.it/flyer/2/9/3/4/7/pagine/8.jpg"
-      ],
-      "formato": "Supermercati"
     },
     {
       "catena": "Pro7",
@@ -1549,52 +2021,6 @@
         "https://resources.volantinopiu.it/flyer/2/9/9/4/5/pagine/15.jpg",
         "https://resources.volantinopiu.it/flyer/2/9/9/4/5/pagine/16.jpg",
         "https://resources.volantinopiu.it/flyer/2/9/9/4/5/pagine/17.jpg"
-      ],
-      "formato": "Supermercati"
-    },
-    {
-      "catena": "Pro7",
-      "validoDal": "2026-12-17",
-      "validoAl": "2026-12-31",
-      "fonte": "https://pro7.volantinopiu.com/volantino3017500.html",
-      "pagine": [
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/1.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/2.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/3.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/4.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/5.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/6.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/7.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/8.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/9.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/10.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/11.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/12.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/13.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/14.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/15.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/16.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/17.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/18.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/19.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/20.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/21.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/22.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/23.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/24.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/25.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/26.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/27.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/28.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/29.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/30.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/31.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/32.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/33.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/34.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/35.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/36.jpg",
-        "https://resources.volantinopiu.it/flyer/3/0/1/7/5/pagine/37.jpg"
       ],
       "formato": "Supermercati"
     },
